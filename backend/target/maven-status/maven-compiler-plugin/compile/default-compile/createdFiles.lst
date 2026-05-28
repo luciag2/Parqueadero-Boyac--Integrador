@@ -1,0 +1,8 @@
+util\ConexionDB.class
+servlet\VehiculoServlet.class
+dao\RegistroDAO.class
+util\CORSFilter.class
+model\Registro.class
+dao\VehiculoDAO.class
+model\Vehiculo.class
+servlet\RegistroServlet.class
